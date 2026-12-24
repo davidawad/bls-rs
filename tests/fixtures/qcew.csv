@@ -1,0 +1,4 @@
+area_fips,own_code,industry_code,year,qtr,disclosure_code,qtrly_estabs,month3_emplvl,lq_disclosure_code,lq_month3_emplvl,avg_wkly_wage
+99999,0,10,2099,4,,120,5000,,1.00,1234
+99999,5,10,2099,4,,100,4321,,1.25,1234
+99999,5,31-33,2099,4,N,0,0,N,0,0
